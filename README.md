@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://adennn0.github.io">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=200&section=header&text=Eren%20Serdar&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Backend%20%26%20AI%20Engineer&descAlignY=60&descSize=20" alt="Eren Serdar" width="100%" />
+    <img src="./assets/banner.png" alt="Eren Serdar, Backend & AI Engineer. Click to visit adennn0.github.io" width="100%" />
   </a>
 </p>
 
@@ -27,19 +27,6 @@
 
 ---
 
-## 📊 Development Metrics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=adennn0&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adennn0&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=adennn0&theme=github-dark-blue&hide_border=true&background=0D1117" alt="GitHub streak" />
-</p>
-
----
-
 ## 🛠️ Featured Projects
 
 **🍳 Chef Bono: Voice & Vision AI Recipe Assistant** *(graduation project, team)*
@@ -55,3 +42,20 @@ Trilingual (TR/EN/IT) site with news & blog, projects, committees and contact pa
 ---
 
 <p align="center"><sub>Thanks for stopping by 👋</sub></p>
+
+<!--
+  DEVELOPMENT METRICS (şimdilik kapalı)
+  Projeleri yükleyip commit geçmişi oluştuktan sonra, bu bloğu yorumdan çıkarıp
+  yukarıdaki "Thanks for stopping by" satırından hemen önce kullanabilirsin.
+
+## 📊 Development Metrics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=adennn0&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adennn0&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=adennn0&theme=github-dark-blue&hide_border=true&background=0D1117" alt="GitHub streak" />
+</p>
+-->

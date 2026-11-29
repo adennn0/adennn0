@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hello-binary.svg" width="100%" alt="Hello in binary" />
+  <img src="https://raw.githubusercontent.com/adennn0/adennn0/main/assets/hello-binary.svg?v=2" width="100%" alt="Hello in binary" />
 </p>
 
 # Let's Connect and have a Chat! 💬

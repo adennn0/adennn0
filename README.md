@@ -1,4 +1,6 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&text=Hello!&height=100&section=header" width="100%" alt="header" />
+<p align="center">
+  <img src="./assets/hello-binary.svg" width="100%" alt="Hello in binary" />
+</p>
 
 # Let's Connect and have a Chat! 💬
 
@@ -47,10 +49,10 @@ hobbies: ["Rugby (TED University Rugby Team)"]
 ## 🚀 Some Tools I Have Used and Learned
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,python,java,js,html,css,react,nextjs,flask,postgres,sqlite,azure,git,powershell,windows,numpy,opencv&perline=9" alt="tools" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,python,java,js,html,css,react,nextjs,flask,postgres,sqlite,azure,git,powershell,windows,opencv&perline=9" alt="tools" />
 </p>
 
-**Also:** ASP.NET Core · Entity Framework · LINQ · SQL Server · REST API · JWT · IdentityServer · NextAuth · Blazor · Fluent UI · Active Directory · Gemini API · Whisper · Piper TTS
+**Also:** ASP.NET Core · Entity Framework · LINQ · SQL Server · REST API · JWT · IdentityServer · NextAuth · Blazor · Fluent UI · Active Directory · NumPy · Gemini API · Whisper · Piper TTS
 
 ---
 
@@ -68,4 +70,4 @@ Trilingual (TR/EN/IT) site with news & blog, projects, committees and contact pa
 
 ---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="footer" />
+<p align="center"><sub>Thanks for stopping by 👋</sub></p>

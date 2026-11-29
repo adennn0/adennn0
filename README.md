@@ -1,48 +1,19 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/adennn0/adennn0/main/assets/hello-binary.svg?v=3" width="100%" alt="Hello in binary" />
+  <a href="https://adennn0.github.io">
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=200&section=header&text=Eren%20Serdar&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Backend%20%26%20AI%20Engineer&descAlignY=60&descSize=20" alt="Eren Serdar" width="100%" />
+  </a>
 </p>
 
-# Let's Connect and have a Chat! 💬
+<p align="center">
+  👋 Hi, I'm Eren, a computer engineer who builds backend systems 🛠️ and AI-powered tools 🤖.
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/eren-serdar)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eren.serdar.dev@gmail.com)
-[![Ticulture](https://img.shields.io/badge/Ticulture.eu-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ticulture.eu)
-
----
-
-## 👨🏻‍💻 A Little Bit About Me and My Interests
-
-```yaml
-name: Eren Serdar
-located_in: Ankara, Türkiye
-role: Computer Engineer (Backend & AI)
-education:
-  [
-    "B.Sc. in Computer Engineering, TED University (100% English, 50% scholarship)",
-  ]
-
-fields_of_interests:
-  [
-    "Backend Development",
-    "REST APIs & Authentication",
-    "Machine Learning",
-    "Multimodal / Voice AI",
-    "Data Pipelines (ETL)",
-    "Cloud (Azure)",
-  ]
-
-experience:
-  [
-    "Machine Learning Engineering Intern @ FlyRank AI",
-    "Backend Developer Intern @ EduKare (K-12 school management platform, 20+ modules)",
-    "Software Engineer Intern @ VBT Yazılım",
-    "Software Engineer Intern @ DOSOFT",
-  ]
-
-ai_assisted_development: ["Claude", "Claude Code", "ChatGPT Codex"]
-communities: ["IEEE TEDU Student Branch", "GDG on Campus TEDU"]
-hobbies: ["Rugby (TED University Rugby Team)"]
-```
+<p align="center">
+  <a href="https://adennn0.github.io"><img src="https://img.shields.io/badge/WEBSITE-adennn0.github.io-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://linkedin.com/in/eren-serdar"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:eren.serdar.dev@gmail.com"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://ticulture.eu"><img src="https://img.shields.io/badge/TICULTURE.EU-30363d?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Ticulture" /></a>
+</p>
 
 ---
 
@@ -53,6 +24,19 @@ hobbies: ["Rugby (TED University Rugby Team)"]
 </p>
 
 **Also:** ASP.NET Core · Entity Framework · LINQ · SQL Server · REST API · JWT · IdentityServer · NextAuth · Blazor · Fluent UI · Active Directory · NumPy · Gemini API · Whisper · Piper TTS
+
+---
+
+## 📊 Development Metrics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=adennn0&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adennn0&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=adennn0&theme=github-dark-blue&hide_border=true&background=0D1117" alt="GitHub streak" />
+</p>
 
 ---
 

@@ -37,9 +37,9 @@ experience:
     "Software Engineer Intern @ DOSOFT",
   ]
 
-currently_exploring: ["Embeddings & clustering", "Voice assistants with Whisper + Piper TTS", "Next.js"]
-open_to: ["Backend / AI roles"]
-hobbies: ["Rugby", "Building side projects", "Tinkering with AI tools"]
+ai_assisted_development: ["Claude", "Claude Code", "ChatGPT Codex"]
+communities: ["IEEE TEDU Student Branch", "GDG on Campus TEDU"]
+hobbies: ["Rugby (TED University Rugby Team)"]
 ```
 
 ---
@@ -47,10 +47,10 @@ hobbies: ["Rugby", "Building side projects", "Tinkering with AI tools"]
 ## 🚀 Some Tools I Have Used and Learned
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,python,java,js,react,nextjs,flask,postgres,sqlite,azure,docker,git,linux,powershell,figma,vscode&perline=9" alt="tools" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,python,java,js,html,css,react,nextjs,flask,postgres,sqlite,azure,git,powershell,windows,numpy,opencv&perline=9" alt="tools" />
 </p>
 
-**Also:** ASP.NET Core · Entity Framework · LINQ · SQL Server · JWT · IdentityServer · NextAuth · Blazor · OpenCV · NumPy · Gemini API · Whisper · Piper TTS
+**Also:** ASP.NET Core · Entity Framework · LINQ · SQL Server · REST API · JWT · IdentityServer · NextAuth · Blazor · Fluent UI · Active Directory · Gemini API · Whisper · Piper TTS
 
 ---
 
